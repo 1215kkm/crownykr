@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://1215kkm.github.io/crownykr/sitemap.xml
